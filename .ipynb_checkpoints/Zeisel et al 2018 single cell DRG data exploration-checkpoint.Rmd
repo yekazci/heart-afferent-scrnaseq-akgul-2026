@@ -45,7 +45,7 @@ head(Zeisel_et_al_DRG_data_Seurat$Neurotransmitter)
 
 head(Idents(Zeisel_et_al_DRG_data_Seurat))
 
-VlnPlot(Zeisel_et_al_DRG_data_Seurat, features = c("Chrna4" , "Gpr35", "Mrgpr5", "Mrgpra3", "Mrgprb4"), ncol = 2) ### 2 images in a row.
+VlnPlot(Zeisel_et_al_DRG_data_Seurat, features = c("P2rx2", "P2rx3", "Scn10a", "Mrgpra3", "Mrgprd", "Mrgprx1", "Chrna4", "Il31ra", "Trpv1", "Nppb", "Osmr", "Sst"), ncol = 3) ### 3 images in a row; the twelve genes of Supplementary Figure 8.
 
 sessionInfo()
 

@@ -65,7 +65,7 @@ seurat_data = seurat_data[, NG_cell_rownames]
 
 ### Violin plots for the select genes:
 
-VlnPlot(seurat_data, features = c("Lypd6"))
+VlnPlot(seurat_data, features = c("P2rx2", "P2rx3", "Scn10a", "Ptgdr", "Hcrtr2", "Lypd6", "Ahcy", "Gal", "Trpv1"), ncol = 3) ### 3 images in a row; the nine genes of Supplementary Figure 9.
 
 ### Check the number of cells in each cluster:
 
@@ -106,7 +106,7 @@ table(idents_data_NG_cells$cluster ==  "NG3")
 
 ### Firstly add NG cluster names into a vector:
 
-NG_names = paste("NG", sep = "", 1:16)  
+NG_names = paste("NG", sep = "", 1:18)  
 
 
 for (x in 1:length(NG_names)) {print(paste0((NG_names[x]),":"," ", table(idents_data_NG_cells$cluster ==  NG_names[x])[2]," ","cells"))}
